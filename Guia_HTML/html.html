@@ -1,0 +1,690 @@
+<HTML>
+
+<HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+body,td,th {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+</style>
+</HEAD>
+<BODY BACKGROUND="Imagenes/htmlbackground.png" BGPROPERTIES=fixed BGCOLOR=#c6e7de TEXT=black LINK=306699 VLINK=303366>
+<H1 ALIGN=center><A NAME="arriba">HTML</A></H1><br>
+<TABLE CELLSPACING=50>
+<TR><TD WIDTH=50% VALIGN=top>
+<OL TYPE=I>
+	<LI><font size="2"><STRONG><A HREF="#I">INTRODUCCIÓN</A></STRONG></font>
+    <br>
+	<br>
+	<LI><font size="2"><STRONG><A HREF="#II">TEXTO</A></STRONG></font>
+        <UL TYPE=disc><font size="2">
+        	<LI><A HREF="#II1">ATRIBUTOS DEL TEXTO</A>
+            <LI><A HREF="#II2">HEADERS</A>
+            <LI><A HREF="#II3">SALTO DE LÍNEA</A>
+          	<LI><A HREF="#II4">PÁRRAFO</A>
+            <LI><A HREF="#II5">NEGRITA, CURSIVA Y SUBRAYADO</A>
+            <LI><A HREF="#II6">CAMBIAR COLOR Y TAMA&Ntilde;O POR DEFECTO DEL TEXTO</A>
+            <LI><A HREF="#II7">SUBSCRITPS Y SUPERSCRIPTS</A>
+            <LI><A HREF="#II8">TEXTO MONOESPACIADO</A>
+            <LI><A HREF="#II9">TEXTO OCULTO</A>
+        </font></UL>
+        <br>
+    <LI><font size="2"><STRONG><A HREF="#III">IMÁGENES</A></STRONG></font>
+     	<UL TYPE=disc><font size="2">
+        	<LI><A HREF="#III1">INSERTAR IMÁGENES</A>
+            <LI><A HREF="#III2">VINCULAR IMÁGENES A OTRAS IMÁGENES</A>
+            <LI><A HREF="#III3">ENVOLVER IMÁGENES CON TEXTO A UN LADO</A>
+            <LI><A HREF="#III4">CONTROLES DE ENVOLTURA DE TEXTO</A>
+            <LI><A HREF="#III5">A&Ntilde;ADIR ESPACIO A LOS LADOS DE UNA IMÁGEN</A>
+            <LI><A HREF="#III6">ALINEADO DEL TEXTO CON LA IMAGEN</A>
+            <LI><A HREF="#III7">REGLAS HORIZONTALES</A>
+        </font></UL>
+          <br>
+
+   <LI><font size="2"><STRONG><A HREF="#IV">AJUSTES DE LA PÁGINA</A></STRONG></font>
+   	    <UL TYPE=disc><font size="2">
+        	<LI><A HREF="#IV1">COLOR DE FONDO DE LA PÁGINA</A>
+        	<LI><A HREF="#IV2">IMAGEN DE FONDO DE LA PÁGINA</A>
+       		<LI><A HREF="#IV3">ETIQUETA &lt;CENTER&gt;</A>
+			<LI><A HREF="#IV4">MÁRGENES DE LA PÁGINA</A>
+ 			<LI><A HREF="#IV5">CREAR LÍNEAS INDIVISIBLES</A>
+			<LI><A HREF="#IV6">CREAR SANGRÍAS (Usando listas)</A>
+   			<LI><A HREF="#IV7">CALZOS CON PÍXELES</A>
+    		<LI><A HREF="#IV8">PÁRRAFOS DE CITA</A>
+   			<LI><A HREF="#IV9">TEXTO CON FORMATO</A>
+       	</font></UL>
+    <br>
+    <LI><font size="2"><STRONG><A HREF="#V">LINKS</A></STRONG></font>
+   	  <UL TYPE=disc><font size="2">
+       		<LI><A HREF="#V1">CREAR LINKS</A>
+       		<LI><A HREF="#V2">ANCLAS</A>
+       		<LI><A HREF="#V3">ABRIR UN VÍNCULO EN UNA VENTANA NUEVA</A>
+      		<LI><A HREF="#V4">IMÁGENES CON VÍNCULOS POR REGIONES (MAPAS)</A>
+       		<LI><A HREF="#V5">CAMBIAR LOS COLORES DE LOS VÍNCULOS</A>
+     	 </font></UL>
+        
+	</OL></TD>
+<TD WIDTH=50%  VALIGN=top><OL TYPE=I START=6>
+  <LI><font size="2"><STRONG><A HREF="#VI">LISTAS</A></STRONG></font>
+    <UL TYPE=disc>
+      <font size="2">
+        <LI><A HREF="#VI1">LISTAS ORDENADAS</A>
+        <LI><A HREF="#VI2">LISTAS SIN ORDEN</A>
+        <LI><A HREF="#VI3">LISTAS DE DEFINICIONES</A>
+        <LI><A HREF="#VI4">LISTAS ANIDADAS</A>   
+        </font>
+    </UL>
+    <br>
+  <LI><font size="2"><STRONG><A HREF="#VII">TABLAS</A></STRONG></font>
+    <UL TYPE=disc>
+      <font size="2">
+        <LI><A HREF="#VII1">CREAR TABLA</A>
+        <LI><A HREF="#VII2">BORDE DE LA TABLA</A>
+        <LI><A HREF="#VII3">ANCHO DE LA TABLA</A>
+        <LI><A HREF="#VII4">CELDAS IRREGULARES</A>
+        <LI><A HREF="#VII5">ALINEAR CONTENIDO CELDA</A>
+        <LI><A HREF="#VII6">M&Aacute;RGENES DE LAS CELDAS</A>
+        <LI><A HREF="#VII7">CAMBIAR COLOR DE CELDA</A>
+        <LI><A HREF="#VII8">INSERTAR IMAGEN DE FONDO EN CELDA</A>
+        </font>
+        </UL><br>
+
+  <LI><font size="2"><STRONG><A HREF="#VIII">FRAMES</A></STRONG></font>
+  <UL TYPE=disc>
+      <font size="2">
+        <LI><A HREF="#VIII1">CREAR FRAMES EN FILA</A>
+        <LI><A HREF="#VIII2">CREAR FRAMES EN COLUMNA</A>
+        <LI><A HREF="#VIII3">CREAR FRAMES EN FILAS Y COLUMNAS</A>
+        <LI><A HREF="#VIII4">CREAR FRAMES COMBINADOS</A>
+        <LI><A HREF="#VIII5">INCRUSTAR UN FRAME EN UNA WEB</A>
+        <LI><A HREF="#VIII6">ATRIBUTOS DE LOS FRAMES</A>
+        <LI><A HREF="#VIII7">FRAMES DINÁMICOS</A>
+        </FONT>
+        </UL>
+</OL>
+</TD></TR></TABLE>
+<H2 ALIGN=center><A NAME="I">INTRODUCCIÓN</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>    
+<P ALIGN="center">Sintáxis Etiquetas, atributos y valores.
+Los valores de los atributos van despues de un signo de igual y normalmente entre comillas.</P>
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+
+<H2 ALIGN=center><A NAME="II">TEXTO</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II1">ATRIBUTOS DEL TEXTO</A></H3>
+<P ALIGN=center>
+  <FONT COLOR="teal"><CODE>&lt;FONT FACE=&quot;Calibri&quot; COLOR=green SIZE=1&gt;...FONT&gt;</CODE></FONT>  
+</p><P ALIGN=center>
+ <B ALIGN=center><FONT COLOR="teal"><CODE>FONT</CODE></FONT></B> es la etiqueta para texto.
+  <BR>
+  <B ALIGN=center><FONT COLOR="teal"><CODE>FACE</CODE></FONT></B> es el Atributo para cambiar la fuente.
+  <BR>
+  <B ALIGN=center><FONT COLOR="teal"><CODE>SIZE</CODE></FONT></B> atributo de tama&ntilde;o.
+  <BR>
+  <B ALIGN=center><FONT COLOR="teal"><CODE>COLOR</CODE></FONT></B> es el atributo para cambiar el color.</p>
+<P ALIGN=center>Ejemplos:</p>
+
+<P ALIGN=center>
+<FONT FACE="Calibri, Verdana">Usar Calibri (o Verdana si no esta Calibri)</FONT>
+<br>
+<BR><FONT SIZE=1>Tama&ntilde;o de la fuente cambiado a "1"</FONT>
+<br>
+<BR>
+<FONT COLOR="blue">Color de texto cambiado con "blue"</FONT>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+
+<H3 ALIGN=center><A NAME="II2">HEADERS</A></H3>
+<P ALIGN="center"> <FONT COLOR="teal"><CODE>&lt;Hn&gt;...&lt;/Hn&gt;</CODE></FONT></P>
+<P ALIGN="center">Admiten el atributo <FONT COLOR="teal"><CODE>ALIGN</CODE></FONT>.
+  <BR>
+  A&ntilde;aden espacio por defecto entre las l&iacute;neas.
+<H1 ALIGN=left><FONT COLOR="teal">Header 1</FONT></H1>
+<H2 ALIGN=left><FONT COLOR="teal">Header 2</FONT></H2>
+<H3 ALIGN=center><FONT COLOR="teal">Header 3</FONT></H3>
+<H4 ALIGN=center><FONT COLOR="teal">Header 4</FONT></H4>
+<H5 ALIGN=right><FONT COLOR="teal">Header 5</FONT></H5>
+<H6 ALIGN=right><FONT COLOR="teal">Header 6</FONT></H6>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II3">SALTO DE L&Iacute;NEA</A></H3>
+<P ALIGN=center><FONT COLOR="teal"><CODE>&lt;br&gt;</CODE></FONT>
+</P>
+<P ALIGN=center>Etiqueta para separar el texto por l&iacute;neas.<BR>
+  No necesita cierre.<br>
+</P>
+<P ALIGN=center>&nbsp;</P>
+
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II4">P&Aacute;RRAFOS</A></H3>
+<P ALIGN=center><FONT COLOR="teal"><CODE>&lt;P&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/P&gt;</CODE></FONT></P>
+<P ALIGN="center">Admiten el atributo <FONT COLOR="teal"><CODE>ALIGN</CODE></FONT>.</P>
+<P ALIGN=left>Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.</P>
+<P ALIGN=Right>Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.Divisi&oacute;n de p&aacute;rrafo.</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II5">NEGRITA, CURSIVA, SUBRAYADO Y TACHADO</H3>
+<P ALIGN="center">
+<FONT COLOR="teal"><CODE>&lt;B&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/B&gt;</CODE></FONT><br>
+  <B>Texto en Negrita</B>
+<BR>
+<br>
+<FONT COLOR="teal"><CODE>&lt;I&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/I&gt;</CODE></FONT><br>
+<I>Texto en Cursiva</I>
+  <BR>
+  <br>
+ <FONT COLOR="teal"><CODE>&lt;U&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/U&gt;</CODE></FONT><br>
+  <U>Texto subrayado</U>
+  <br>
+  <br>
+  <FONT COLOR="teal"><CODE>&lt;STRIKE&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/STRIKE&gt;</CODE></FONT><br>
+  <STRIKE>Texto tachado</STRIKE>
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II6">CAMBIAR COLOR<BR>Y<BR>TAMA&Ntilde;O DEL TEXTO POR DEFECTO</A></H3>
+<P ALIGN="center"><CODE><FONT COLOR="teal">BASEFONT SIZE=</FONT>n</CODE> Para cambiar el tama&ntilde;o por de fecto del texto en la p&aacute;gina.
+(no va)
+<BR>
+Para cambiar el color por defecto del texto de la p&aacute;gina, se a&ntilde;ade
+<BR>
+text=(Valor hexadecimal de color o nombre) dentro de la etiqueta <FONT COLOR="teal"><CODE>&lt;BODY&gt;</CODE></FONT>
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II7">SUPERSCRIPTS Y SUBSCRIPTS</A></H3>
+<P ALIGN="center">Suben o bajan texto respecto a la linea base.<br>
+  <br>
+  <FONT COLOR="teal"><CODE>&lt;SUB&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/SUB&gt;</CODE></FONT><BR>
+H<SUB>2</SUB>O
+<br>
+<br>
+<FONT COLOR="teal"><CODE>&lt;SUP&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/SUP&gt;</CODE></FONT><BR>E=mc<SUP>2</SUP>
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II8">TEXTO MONOESPACIADO</A></H3>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>&lt;CODE&gt;</CODE></FONT>...<FONT COLOR="teal"><CODE>&lt;/CODE&gt;</CODE></FONT><FONT COLOR="teal"><br>
+</FONT><CODE>
+<br>
+La etiqueta CODE carga
+<BR>
+una fuente monoespaciada y Co&ntilde;azo</CODE>
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="II9">TEXTO OCULTO</A></H3>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>&lt;!--</CODE></FONT>...<FONT COLOR="teal"><CODE>--&gt;</CODE></FONT><br>
+  <br>
+  Etiqueta para incluir texto <br>
+invisible en el navegador.
+<br>
+No necesita cierre.
+<!--Texto oculto, solo visible en el codigo fuente--></P>
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+<H2 ALIGN=center><A NAME="III">IMÁGENES</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="III1">INSERTAR IMÁGENES</A></H3>
+<P ALIGN=center>Para insertar imágenes:
+  <br>
+  <FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;image.ext&quot;&gt;</CODE></FONT>
+  <br>
+  <br>
+  Admite el atributo <FONT COLOR="teal"><CODE>&lt;BORDER=n&gt;</CODE></FONT>(el color del borde es el del texto)<br>
+  y <FONT COLOR="teal"><CODE>&lt;ALT=...&gt;</CODE></FONT>para incluir un texto alternativo a la imagen.
+  <br>
+  <br>
+  <FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;GIF/image.png&quot; BORDER=3 ALT=&quot;Imagen Insertada&quot;&gt;</CODE></FONT>
+  <br>
+  <br>
+  <IMG SRC="Imagenes/image.png" BORDER=3 ALT="Imagen Insertada">
+<P ALIGN=center>Los atributos <CODE><FONT COLOR="teal">WIDTH=</FONT>x</CODE> y <CODE><FONT COLOR="teal">WIDTH=</FONT>y</CODE
+  ><br>
+    varian el tama&ntilde;o de la imagen.<br>
+    <br>
+    <FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;GIF/image.png&quot; WIDTH=200 y HEIGHT=28&gt;</CODE></FONT><br>
+    <br>
+ <IMG SRC="Imagenes/image.png" WIDTH=200 y HEIGHT=28>
+   
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="III2">VINCULAR IMÁGENES A OTRAS IMAGENES</A></H3>
+ <P ALIGN="center"><FONT COLOR="teal"><CODE>&lt;A HREF=&quot;GIF/imagen vinculo.png&quot;&gt;&lt;IMG SRC=&quot;GIF/miniatura vinculo.png&quot;&gt;</CODE></FONT><br>
+   <br>
+<A HREF="Imagenes/image.png"><IMG SRC="Imagenes/image.png" WIDTH=50 y HEIGHT=28></A></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="III3">ENVOLVER IMAGEN CON TEXTO A UN LADO</A></H3>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;image.*&quot; ALIGN=right/left&gt;</CODE></FONT> + Texto<br>
+  <br>
+<FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;GIF/image.png&quot; ALIGN=left&gt;</CODE></FONT><br>
+<br>
+  <IMG SRC="Imagenes/image.png" ALIGN=left>
+<P ALIGN=left>Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H4 ALIGN="center"><A NAME="III4">CONTROLES ENVOLTURA DE TEXTO</A></H4>
+<P ALIGN=center>
+Al añadir <FONT COLOR="teal"><CODE>&lt;BR CLEAR=left&gt;</CODE></FONT>, <FONT COLOR="teal"><CODE>&lt;BR CLEAR=right&gt;</CODE></FONT> y <FONT COLOR="teal"><CODE>&lt;BR CLEAR=all&gt;</CODE></FONT> el comportamiento del texto varia evitando envolver objetos a la izquierda, derecha o ambos lados (estrechar la ventana para ver los ejemplos de abajo).<P ALIGN=center><FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;image.*&quot; ALIGN=<strong>left</strong>&gt;&lt;BR CLEAR=<strong>right</strong>&gt; </CODE></FONT>...texto... <P ALIGN=center><FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;image.*&quot; ALIGN=<strong>right</strong>&gt;</CODE></FONT></P><br>
+
+<IMG SRC="Imagenes/image.png" WIDTH=500 HEIGHT=180 ALIGN=left><BR CLEAR=right><br>
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+  Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+<IMG SRC="Imagenes/image.png" WIDTH=450 HEIGHT=180 ALIGN=right></p>
+
+<P ALIGN=center>&nbsp;</P>
+<P ALIGN=center>&nbsp;</P>
+<P ALIGN=center>&nbsp;</P>
+<P ALIGN=center>&nbsp;</P>
+<P ALIGN=center>&nbsp;</P>
+<P ALIGN=center><FONT COLOR="teal"><CODE>&lt;IMG SRC=&quot;image.*&quot; ALIGN=<strong>right</strong>&gt;&lt;BR CLEAR=<strong>left</strong>&gt; ...texto... &lt;IMG SRC=&quot;image.*&quot; ALIGN=<strong>left</strong>&gt;</CODE></FONT></P>
+<br>
+<P ALIGN=center><IMG SRC="Imagenes/image.png" WIDTH=500 HEIGHT=180 ALIGN=right><BR CLEAR=left>Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-
+Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto-Texto
+<IMG SRC="Imagenes/image.png" WIDTH=450 HEIGHT=180 ALIGN=left></p>
+<br> 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="III5">A&Ntilde;ADIR ESPACIO A LOS LADOS DE UNA IMAGEN</A></H3>
+<P ALIGN="center">Los atributos<FONT COLOR="teal"> </FONT><FONT COLOR="teal"><CODE>HSPACE=n</CODE></FONT>
+y
+<FONT COLOR="teal"><CODE>NSPACE=n</CODE></FONT> a&ntilde;aden p&iacute;xeles a las imagenes en ambos lados verticales u horizontales a la vez.
+<P ALIGN="center"><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><br>
+<IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 HSPACE=5 VSPACE=5><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><br>
+<IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70><br>
+<br>
+Los imagen central tiene <FONT COLOR="teal"><CODE>HSPACE=5</CODE></FONT> y <FONT COLOR="teal"><CODE>NSPACE=5</CODE></FONT>. Al a&ntilde;adir este margen, desplaza horizontalmente a las otras im&aacute;genes y verticalmente a la l&iacute;nea de imagenes superior.
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="III6">ALINEADO DEL TEXTO CON IMÁGEN</A></H3>
+<P ALIGN="center">Para resolver problemas  de alineado con im&aacute;genes como el del ejemplo anterior, las im&aacute;genes tienen el atributo <FONT COLOR="teal"><CODE>ALIGN=direction</CODE></FONT> con las siguientes variables:
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=texttop</CODE></FONT><br>
+Alinea la imagen con el texto má alto de la línea.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=texttop>
+  con ALIGN=texttop.<br>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=top</CODE></FONT><br>
+Alinea la imagen con el 
+elemento m&aacute;s alto de la l&iacute;nea.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=top>
+  con ALIGN=top.<br>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=middle</CODE></FONT><br>
+Alinea el centro de la imagen con la l&iacute;nea base del texto.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=middle>
+  con ALIGN=middle.<br>
+  <br>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=absmiddle</CODE></FONT><br>
+Alinea el centro de la imagen con la l&iacute;nea base del texto.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=absmiddle>
+  con ALIGN=absmiddle.<br>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=bottom</CODE></FONT><br>
+Alinea el la base de la imagen con la línea base del texto. Es la alineación por defecto.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100 ALIGN=texttop><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=bottom>
+  con ALIGN=bottom.<br>
+  <br>
+<P ALIGN="center"><FONT COLOR="teal"><CODE>ALIGN=absbottom</CODE></FONT><br>
+Alinea el la base de la imagen con la base del elemento más alto.
+<P ALIGN="center"><br>
+  <IMG SRC="Imagenes/block.png" WIDTH=70 HEIGHT=100 ALIGN=middle><FONT SIZE=30>L</FONT>a posici&oacute;n de la <IMG SRC="Imagenes/image.png" WIDTH=70 HEIGHT=70 ALIGN=absbottom>
+con ALIGN=absbottom.<br>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="III7">REGLAS HORIZONTALES</H3>
+<P ALIGN="center">La etiqueta <FONT COLOR="teal"><CODE>&lt;HR&gt;</CODE></FONT> para crear reglas horizontales tiene los atributos <FONT COLOR="teal"><CODE>SIZE=n</CODE></FONT> (altura en p&iacute;xeles),
+  <FONT COLOR="teal"><CODE>WIDTH=n</CODE></FONT> (anchura en p&iacute;xeles o en % del ancho del documento)
+y <FONT COLOR="teal"><CODE>ALIGN=left/right/center</CODE></FONT> (alineado).<br>
+<FONT COLOR="teal"><CODE>NOSHADE</CODE></FONT> se a&ntilde;ade para crear una regla sin sombreado.
+<P ALIGN="center"><FONT COLOR="teal"><CODE>&lt;HR SIZE=8 WIDTH=35% ALIGN=center&gt;</CODE></FONT>
+<HR SIZE=8 WIDTH=100% ALIGN=center><br>
+<H2 ALIGN=center><A NAME="IV">AJUSTES DE LA PÁGINA</A></H2>
+  <P ALIGN="center">Ajustes generales de la p&aacute;gina
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV1">COLOR DE FONDO DE LA P&Aacute;GINA</A></H3>
+<P ALIGN="center">Para cambiar el color de fondo de la página hay que añadir dentro de la etiqueta 
+<FONT COLOR="teal"><CODE>&lt;BODY&gt;</CODE></FONT> al comienzo del documento <FONT COLOR="teal"><CODE>BGCOLOR=</CODE></FONT>(Valor hexadecimal de color o nombre).</p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV2">IMAGEN  DE FONDO EN LA P&Aacute;GINA</A></H3> 
+<P ALIGN="center">Cuando la imagen es más pequeña que la pantalla se repite en mosaico desde la esquina superior izquierda hacia la inferior derecha.<br>
+Para colocar una imagen de fondo hay que añadir dentro de la etiqueta 
+<FONT COLOR="teal"><CODE>&lt;BODY&gt;</CODE></FONT> al comienzo del documento <FONT COLOR="teal"><CODE>BACKGROUND="image.*</CODE></FONT>. <br>
+Si incluimos <FONT COLOR="teal"><CODE>BACKGROUNDPROPERTIES=fixed</CODE></FONT> el fondo permanece estático al moverse por la página.<br>
+</p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV3">ETIQUETA &lt;CENTER&gt;</A></H3>
+<P ALIGN="center">La etiqueta <FONT COLOR="teal"><CODE>&lt;CENTER&gt;</CODE></FONT> se utiliza para alinear con el centro de la p&aacute;gina pr&aacute;cticamente cualquier elemento de HTML (imagenes, headers, p&aacute;rrafos, tablas...).<br>
+Similar al atributo align, pero como etiqueta aplicable a cualquier cosa.</p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV4">M&Aacute;RGENES DE LA P&Aacute;GINA</A></H3>
+<P ALIGN="center">Dentro de la etiqueta <FONT COLOR="teal"><CODE>&lt;BODY&gt;</CODE> </FONT>se puede introducir el margen izquierdo con <CODE><FONT COLOR="teal">LEFTMARGIN=</FONT></CODE>n y el superior con <FONT COLOR="teal"><CODE>TOPMARGIN=</CODE></FONT>n.</p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV5">CREAR L&Iacute;NEAS INDIVISIBLES</A></H3>
+<P ALIGN="center">La etiqueta <FONT COLOR="teal"><CODE>&lt;NOBR></CODE></FONT> acontando una l&iacute;nea de texto hace que esta no se parta en dos al ser mas estrecha que la ventana.<br>
+Adem&aacute;s de esta etiqueta puede incluirse La etiqueta <FONT COLOR="teal"><CODE>&lt;WBR&gt;</CODE></FONT> (sin cierre) en el punto en el que la l&iacute;nea se partir&iacute;a en caso de ter que partirse.
+
+<br>
+<OBR>
+AHHH<WBR>HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!!!!</NOBR><br>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV6">CREAR SANGR&Iacute;AS (Usando Listas)</A></H3>
+<P ALIGN="center">A&ntilde;adiendo la etiqueta <FONT COLOR="teal">><CODE>&lt;UL&gt;&lt;/UL&gt;></CODE></FONT> acontando un texto a&ntilde;ade una sangra a la izquierda.<br>
+<UL>Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh<br>
+  hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh<br>
+hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh!!!</UL>
+  <HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV7">CALZOS CON P&Iacute;XELES</A></H3>
+<P ALIGN="center">Una manera de crear espacios como sangr&iacute;as es utilizar p&iacute;xeles transparentes escalados para ocupar &aacute;reas de la p&aacute;gina.</P>
+<IMG SRC="Imagenes/pixelshim.png" WIDTH=40 HEIGHT= 50
+   ALIGN=absmiddle HSPACE=15>Ahhhhhhhhhhhhhhhhhhhhhhhhhh!!!<br>
+
+ <HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="IV8">P&Aacute;RRAFOS DE CITA</A></H3>
+<P ALIGN="center">La etiqueta <FONT COLOR="teal"><CODE>&lt;BLOCKQUOTE&gt;</CODE></FONT> sirve para introducir p&aacute;rrafos de cita.<br>
+  El efecto puede variar con el navegador.
+<blockquote>La noche pasó lentamente. Salió el sol. Los hobbits se levantaron bastante tarde y la mañana prosiguió. Se solicitó el concurso de gente, que recibió orden de despejar los pabellones y quitar mesas, sillas, cucharas, cuchillos, botellas, platos, linternas, macetas de arbustos en flor, migajas, papeles, carteras, pañuelos y guantes olvidados, y alimentos no consumidos, que eran muy pocos.</blockquote>
+<H3 ALIGN="center"><A NAME="IV9">TEXTO CON FORMATO</A></H3>
+<P ALIGN="center">Para introducir texto con espacios especiales o tabulación, como tablas hechas con texto plano, se puede utilizar la etiqueta <FONT COLOR="teal"><CODE>&lt;PRE&gt;</CODE></FONT> y as&iacute; evitar que el c&oacute;digo HTML elimine el espaciado del texto.<br>
+<PRE>
+  | 2 | 4 | 6  |8
+__|___|___|____|___
+1 | 2 | 4 | 6  |8
+__|___|___|____|___
+2 | 4 | 8 | 12 |16
+__|___|___|____|___
+3 | 6 | 12| 18 |24
+</PRE>
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+<H2 ALIGN=center><A NAME="V">LINKS</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="V1">CREAR LINKS</A></H3>
+<p ALIGN="center">Para crear v&iacute;nculos utilizamos la etiqueta <FONT COLOR="teal"><CODE>&lt;A></CODE></FONT> y su cierre delimitando un texto o imagen. <br>
+  El v&iacute;nculo al que hace referencia se incluye en la etiqueta con el atributo <FONT COLOR="teal"><CODE>HREF=&quot;page.html&quot;</CODE></FONT>.<br><br> 
+  Ejemplo de un mismo v&iacute;nculo usando un texto y una imagen:</p>
+<p ALIGN="center"><CODE><FONT COLOR="teal">&lt;A HREF=&quot;index.html&quot;&gt;IR A WWW.MIGUELADAS.COM&lt;/A&gt;</FONT></CODE></p>
+<p ALIGN="center"><A HREF="../index.html">IR A WWW.MIGUELADAS.COM</A><br>
+  <br>
+  <CODE><FONT COLOR="teal">&lt;A HREF=&quot;index.html&quot;&gt;&lt;IMG SRC=&quot;GIF/inicio1.gif&quot; BORDER=0&gt;&lt;/A&gt;</FONT></CODE><br>
+  <br>
+  Para controlar el borde que puede aparecer en una imagen  con vínculo utilizamos el atributo 
+<A HREF="../index.html"><code><font color="teal">BORDER=n</font></code><br>
+<br>
+<IMG SRC="../GIF/inicio1.gif" BORDER=0></A></p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="V2">ANCLAS</A></H3>
+<p ALIGN="center">Un ancla es un v&iacute;nculo que lleva a un punto concreto dentro de una página.<br> 
+Para crear un ancla: <CODE><FONT COLOR="teal">&lt;A NAME=&quot;nombre del ancla&quot;&gt;</FONT>...texto...<FONT COLOR="teal">&lt;/A&gt;</FONT></CODE><br>
+<br>
+Vincular hacia un ancla: <CODE><FONT COLOR="teal">&lt;A HREF=&quot;#nombre del ancla&quot;&gt;</FONT>...texto...<FONT COLOR="teal">&lt;/A&gt;</FONT></CODE>
+<br>
+<br>
+<A HREF="#arriba"><STRONG>- Subir Arriba -</STRONG></A><p ALIGN="center">Para vincular a anclas en otra p&aacute;gina web hay que incluir la p&aacute;gina antes del nombre del ancla:<br>
+  <br>
+<CODE><FONT COLOR="teal">&lt;A HREF=&quot;pagina.html#nombre del ancla&quot;&gt;</FONT>...texto...<FONT COLOR="teal">&lt;/A&gt;</FONT></CODE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="V3">ABRIR UN V&Iacute;NCULO EN UNA VENTANA NUEVA</A></H3>
+<p ALIGN="center">Para abrir un enlace en una nueva ventana, se añade a la definci&oacute;n del vínculo <CODE><FONT COLOR="teal">TARGET=_blank</FONT></CODE>.
+<p ALIGN="center"><CODE><FONT COLOR="teal">&lt;A HREF=&quot;index.html&quot; TARGET=_blank&gt;IR A WWW.MIGUELADAS.COM&lt;/A&gt;</FONT></CODE><br>
+  <br>
+<A HREF="../index.html" TARGET=_blank> IR A WWW.MIGUELADAS.COM</a><HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="V4">IM&Aacute;GENES CON V&Iacute;NCULOS POR REGIONES (MAPAS)</A></H3>
+<p ALIGN="center">Para delimitar uno o más enlaces en un área concreta dentro de una imagen, se utiliza la etiqueta
+  <CODE><FONT COLOR="teal">&lt;MAP&gt;</FONT></CODE>
+dentro de la cual se incluye el nombre del mapa con <CODE><FONT COLOR="teal">NAME=&quot;nombre del mapa&quot;</FONT></CODE>.<br>
+<br>
+  Despu&eacute;s se a&ntilde;aden las &aacute;reas de la imagen que contendr&aacute;n v&iacute;nculos con:<br>
+  <br>
+  <CODE><FONT COLOR="teal">&lt;AREA SHAPE=rect COORDS=x1,y1,x2,y2</FONT></CODE>(esquinas sup.izq. e inf. dcha del rect&aacute;ngulo)<CODE><FONT COLOR="teal">&gt;</FONT></CODE><br>
+  o<br>
+  <CODE><FONT COLOR="teal">&lt;AREA SHAPE=circle COORDS=x,y,r</FONT></CODE>(centro del c&iacute;rculo y radio)<CODE><FONT COLOR="teal">&gt;</FONT></CODE><br>
+  o<br>
+<CODE><FONT COLOR="teal">&lt;AREA SHAPE=poly COORDS=x1,y1,x2,y2,x3,y3...</FONT></CODE>(v&eacute;rtices del pol&iacute;gono)<CODE><FONT COLOR="teal">&gt; </FONT></CODE><br>
+<br>
+Despu&eacute;s de cada definici&oacute;n de &aacute;rea se incluir&aacute; el enlace con <CODE><FONT COLOR="teal">&lt;HREF=&quot;url.html&quot;</FONT></CODE>
+<p ALIGN="center">Cerramos la etiqueta con<CODE><FONT COLOR="teal">&lt;/MAP&gt;</FONT></CODE> y por último se incluye la imágen que recibe el mapa, y se relaciona a la etiqueta del mapa anterior incluyendo dentro de la etiqueta <CODE><FONT COLOR="teal">&lt;IMG SRC=imagen.*&gt; </FONT></CODE> el atributo<br>
+  <CODE><FONT COLOR="teal">&lt;USEMAP=&quot;#nombre del mapa&quot;&gt;</FONT></CODE>.<CODE><FONT COLOR="teal"><br>
+  <br>
+  </FONT></CODE><br>
+  <MAP NAME="ejemplomapa">
+    <AREA SHAPE=rect COORDS="0,27,240,158" HREF="http://www.youtube.com">
+    <AREA SHAPE=circle COORDS="343,88,90" HREF="http://www.google.com">
+    <AREA SHAPE=poly COORDS="555,5,655,158,448,158" HREF="http://www.elpais.com">
+  </MAP>
+  <IMG SRC="Imagenes/mapaformas.png" USEMAP="#ejemplomapa"><br>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN="center"><A NAME="V5">CAMBIAR LOS COLORES DE LOS V&Iacute;NCULOS</A></H3>
+<p ALIGN="center">Para cambiar el color de los links, hay que incluir dentro de la etiqueta 
+  <CODE><FONT COLOR="teal">&lt;BODY&gt;</FONT></CODE> :
+<p ALIGN="center"><CODE><FONT COLOR="teal">LINK=#</FONT></CODE> +(Valor Hexadecimal  o nombre de color) - Links sin visitar.
+<p ALIGN="center"><CODE><FONT COLOR="teal">VLINK=#</FONT></CODE> +(Valor Hexadecimal  o nombre de color) - Links visitados.
+<p ALIGN="center"><CODE><FONT COLOR="teal">ALINK=#</FONT></CODE> +(Valor Hexadecimal  o nombre de color) - Momento del click en el link.
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+<H2 ALIGN=center><A NAME="VI">LISTAS</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VI1">LISTAS ORDENADAS</A></H3>
+<p ALIGN="center"><CODE><FONT COLOR="teal">&lt;OL&gt;</FONT></CODE> es la etiqueta empleada para crear listas numeradas. Puede incluir el atributo <CODE><FONT COLOR="teal">TYPE=X</FONT></CODE> donde X es el s&iacute;mbolo para numerar os elementos de la  lista (<I>A</I>,<I>a</I>,<I>I</I>,<I>i</I>,<I>1</I>).<br>
+  El atributo <CODE><FONT COLOR="teal">START</FONT><FONT COLOR="teal">=n</FONT></CODE> estabelece el n&uacute;mero o letra con el que la lista empieza.<br>
+  <br>
+  Cada elemento de la lista, se define con la etiqueta <CODE><FONT COLOR="teal">&lt;LI&gt;</FONT></CODE> (sin cierre).<br>
+  Tras el &uacute;ltimo elemento de la lista, se cierra la misma con <CODE><FONT COLOR="teal">&lt;/OL&gt;</FONT></CODE>.<br>
+<UL> 
+<OL TYPE=A>
+	<LI>Letra A
+  	<LI>Letra B
+  	<LI>Letra C
+  	<LI>Letra D
+</OL>
+</UL>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VI2">LISTAS SIN ORDEN</A></H3>
+<p ALIGN="center">Para listas de elementos sin un orden particular se utiliza la etiqueta <CODE><FONT COLOR="teal">&lt;UL&gt;</FONT></CODE> . El atributo <CODE><FONT COLOR="teal">TYPE=shape</FONT></CODE> sirve para definir el tipo de punto que precede a cada elemento en la lista (<I>disc</I>, <I>circle</I> o <I>square</I>).
+<p ALIGN="center">Cada elemento de la lista, se define con la etiqueta <CODE><FONT COLOR="teal">&lt;LI&gt;</FONT></CODE> (sin cierre).<br>
+Tras el &uacute;ltimo elemento de la lista, se cierra la misma con <CODE><FONT COLOR="teal">&lt;/UL&gt;</FONT></CODE>.<br>
+<UL> 
+<UL TYPE=A>
+  <LI TYPE=square>Cabeza
+  <LI TYPE=disc>Tronco
+  <LI TYPE=circle>Piernas
+  <LI TYPE>Brazos    
+</UL>
+</UL>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VI3">LISTAS DE DEFINICIONES</A></H3>
+<p ALIGN="center">Para hacer listas de elementos y su definici&oacute;n:<br>
+  <CODE><FONT COLOR="teal">&lt;DL&gt;</FONT></CODE> : etiqueta para abrir la lista de definiciones.<br>
+<CODE><FONT COLOR="teal">&lt;DT&gt;</FONT></CODE> : nombre del elemento de la lista de definiciones.<br>
+<CODE><FONT COLOR="teal">&lt;DD&gt;</FONT></CODE> : definici&oacute;n del elemento.
+<UL> 
+<DL>
+	<DT><STRONG>Cabeza</STRONG>
+    <DD>Trozo del cuerpo que esta justo al lado opuesto de los pies.<br>
+		En ocasiones puede estar llena de pelo o idioteces.<br>
+        Puede recibir el nombre de peonza.
+    <DT><STRONG>Pies</STRONG>
+    <DD>Están llenos de uñas casi siempre.<br>
+    	Olor opcional.<br>
+        También conocidos como pinreles.
+</DL>
+</UL>
+
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VI4">LISTAS ANIDADAS</A></H3>
+<p ALIGN="center">Todos los tipos de lista pueden combinarse en listas anidadas.<br>
+Un ejemplo de esto es el índice al comienzo de ésta página.
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+<H2 ALIGN=center><A NAME="VII">TABLAS</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII1">CREAR UNA TABLA</A></H3>
+<p ALIGN="center">Para hacer una tabla utilizamos la etiqueta <CODE><FONT COLOR="teal">&lt;TABLE&gt;</FONT></CODE> y entre la apertura y el cierre incluimos<br>
+la etiqueta <CODE><FONT COLOR="teal">&lt;TR&gt;</FONT></CODE>
+
+para establecer una fila. <br>
+Entre la etiqueta de cierre y apertura de la fila, incluimos </FONT></CODE><CODE><FONT COLOR="teal">&lt;TD&gt;</FONT></CODE> para crear el número de celdas necesario.
+<p ALIGN="center"><CODE><FONT COLOR="teal">&lt;TABLE&gt;&lt;TR&gt;&lt;TD&gt;</FONT></CODE>TABLA SIMPLE<CODE><FONT COLOR="teal">&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;</FONT></CODE>
+<br>
+<TABLE BORDER=1 ALIGN=center><TR><TD>TABLA SIMPLE</TD></TR></TABLE>
+<br>
+<p ALIGN="center"><CODE><FONT COLOR="teal">&lt;TABLE&gt;&lt;TR&gt;&lt;TD&gt;</FONT></CODE>CELDA 1<CODE><FONT COLOR="teal">&lt;/TD&gt;&lt;TD&gt;</FONT></CODE>CELDA 2<CODE><FONT COLOR="teal">&lt;/TD&gt;</FONT></CODE><CODE><FONT COLOR="teal">&lt;/TR&gt;&lt;/TABLE&gt;</FONT></CODE>
+<TABLE BORDER=1 ALIGN=center><TR><TD>CELDA 1</TD><TD>CELDA 2</TD></TR></TABLE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII2">BORDE DE LA TABLA</A></H3>
+<p ALIGN="center">La etiqueta 
+  <CODE><FONT COLOR="teal">&lt;TABLE&gt;</FONT></CODE> tiene los siguientes atributos para el borde:
+<p ALIGN="center"><CODE><FONT COLOR="teal">BORDER=n</FONT></CODE>: ancho de borde en píxeles.<br>
+    <CODE><FONT COLOR="teal">BORDERCOLOR=color</FONT></CODE>: color del borde (para color plano, se usa solo)<br>
+    <CODE><FONT COLOR="teal">BORDERCOLORDARK=color</FONT></CODE>: iluminaci&oacute;n del borde.<br>
+    <CODE><FONT COLOR="teal">BORDERCOLORLIGHT=color</FONT></CODE>: sombreado del borde.<br> <br>
+<CODE><FONT COLOR="teal">&lt;TABLE BORDER=4 BORDERCOLORDARK=teal BORDERCOLORLIGHT=black&gt;&lt;TR&gt;<br>
+&lt;TD&gt;</FONT></CODE>COLOR<CODE><FONT COLOR="teal">&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;</FONT></CODE>
+<TABLE BORDER=4 ALIGN=center BORDERCOLORDARK=teal BORDERCOLORLIGHT=black><TR>
+<TD ALIGN=center>COLOR</TD></TR></TABLE><HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII3">ANCHO LA TABLA</A></H3>
+<p ALIGN="center">Los elementos de las tablas admiten el atributo 
+  <CODE><FONT COLOR="teal">WIDTH</FONT></CODE><br>
+en número de píxeles % del ancho de la página.</p>
+<TABLE BORDER=1 ALIGN=center WIDTH=50%><TR>
+<TD ALIGN=center>Tabla=50% ancho de p&aacute;gina</TD>
+<TD ALIGN=center WIDTH=30>Celda de 30 píxeles de ancho</TD></TR></TABLE><br>
+<p ALIGN="center">En el ejemplo el ancho de la tabla varía al cambiar el tamaño de la ventana,<br>
+pero la celda de la derecha mantiene siempre el ancho de 30 píxeles.</p>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII4">CELDAS IRREGULARES</A></H3>
+<p ALIGN="center">Para crear celdas que ocupen un espacio de m&aacute; de una celda, utilizamos 
+  <CODE><FONT COLOR="teal">ROWSPAN=n</FONT></CODE> o <CODE><FONT COLOR="teal">COLSPAN=n</FONT></CODE>.<br>
+El primero define los n espacios verticales que ocupa una celda, el segundo los horizontales.<br>
+<p ALIGN="center">En la celda 5, <CODE><FONT COLOR="teal">COLSPAN=2</FONT></CODE>
+<TABLE BORDER=2 WIDTH=50% ALIGN=CENTER>
+<TR><TD ALIGN=CENTER>Celda 1</TD><TD ALIGN=CENTER>Celda 2</TD><TD ALIGN=CENTER>Celda 3</TD></TR>
+<TR><TD ALIGN=CENTER>Celda 4</TD><TD COLSPAN=2 ALIGN=CENTER><STRONG>Celda 5</STRONG></TD></TR>
+</TABLE>
+<p ALIGN="center">En la celda 1, <CODE><FONT COLOR="teal">ROWSPAN=2</FONT></CODE>
+<TABLE BORDER=2  WIDTH=50% ALIGN=CENTER>
+<TR><TD ROWSPAN=2 ALIGN=CENTER><STRONG>Celda 1</STRONG></TD><TD ALIGN=CENTER>Celda 2</TD><TD ALIGN=CENTER>Celda 3</TD></TR>
+<TR><TD ALIGN=CENTER>Celda 4</TD><TD ALIGN=CENTER>Celda 5</TD></TR>
+</TABLE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII5">ALINEAR CONTENIDO DE CELDA</A></H3>
+<P ALIGN=center>Para alinear horizontalmente el contenido, utilizar <CODE><FONT COLOR="teal">ALIGN=left/center/right</FONT></CODE>.<br>
+  Para la posici&oacute;n vertical del contenido <CODE><FONT COLOR="teal">VALIGN=top/middle/bottom/baseline</FONT></CODE>.<br>
+  Puede aplicarse a filas o celdas en concreto.<br>
+  <br>
+  Las negritas del ejemplo tienen un alineado especial para la cerda que<br>
+  prevalece a lo indicado en los atributos de la l&iacute;nea.
+</P>
+<TABLE ALIGN=center WIDTH=50% BORDER=2>
+<TR VALIGN=bottom ALIGN=center><TD>CELL<br>1</TD><TD>2</TD><TD VALIGN=top><STRONG>3</STRONG></TD></TR>
+<TR ALIGN=center><TD>4</TD><TD ALIGN=left><STRONG>5</STRONG></TD><TD>6</TD></TR>
+</TABLE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII6">MÁRGENES DE LAS CELDAS</A></H3>
+<P ALIGN=center>Para definir el espacio entre de las celdas:<code><font color="teal">CELLSPACING=n</font></code><br>
+Para definir el espacio entre el contenido de la celda y el borde:<code><font color="teal">CELLPADDING=n</font></code><br>
+<code><font color="teal"><br>
+CELLSPACING=10 CELLPADDING=10</font></code></P>
+<TABLE ALIGN=center BORDER=1 CELLSPACING=10 CELLPADDING=10>
+<TR><TD>1</TD><TD>2</TD><TD>3</TD></TR>
+<TR><TD>4</TD><TD>5</TD><TD>6</TD></TR>
+</TABLE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII7">CAMBIAR COLOR DE CELDA</A></H3>
+<P ALIGN=center>Para cambiar el color de fondo de las celdas:<br>
+<code><font color="teal">BGCOLOR=#+valor hexadecimal de color o nombre</font></code><br>
+Puede aplicarse a filas o celdas en concreto.</P>
+<TABLE ALIGN=center BORDER=1 CELLPADDING=5>
+<TR BGCOLOR=#445599><TD>1</TD><TD>2</TD><TD>3</TD></TR>
+<TR><TD BGCOLOR=red>4</TD><TD BGCOLOR=blue>5</TD><TD BGCOLOR=green>6</TD></TR>
+</TABLE>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VII8">INSERTAR IMAGEN DE FONDO EN CELDA</A></H3>
+<P ALIGN=center>Para poner una imagen de fondo en una celda:<br>
+<code><font color="teal">BACKGROUND=archivodeimagen.*</font></code><br>
+Puede aplicarse a filas o celdas en concreto.</P>
+<TABLE ALIGN=center BORDER=1 CELLPADDING=18>
+  <TR BACKGROUND="Imagenes/block.png">
+    <TD>1</TD>
+    <TD>2</TD>
+    <TD>3</TD>
+  </TR>
+  <TR>
+    <TD>4</TD>
+    <TD BACKGROUND="Imagenes/block.png">5</TD>
+    <TD>6</TD>
+  </TR>
+</TABLE>
+<HR SIZE=8 WIDTH=100% ALIGN=center>
+<H2 ALIGN=center><A NAME="VIII">FRAMES</A></H2>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII1">CREAR FRAMES EN FILA</A></H3>
+<P ALIGN=center><A HREF="Frames/Filas/FrameFilas.html" TARGET=_blank>-LINK-</A></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII2">CREAR FRAMES EN COLUMNA</A></H3>
+<P ALIGN=center><A HREF="Frames/Columnas/FrameColumnas.html" TARGET=_blank>-LINK-</A></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII3">CREAR FRAMES EN FILAS Y COLUMAS</A></H3>
+<P ALIGN=center><A HREF="Frames/Mixto/FrameMixto.html" TARGET=_blank>-LINK-</A></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII4">CREAR FRAMES COMBINADOS</A></H3>
+<P ALIGN=center><A HREF="Frames/Anidados/FrameAnidado.html" TARGET=_blank>-LINK-</A></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII5">INCRUSTAR UN FRAME EN UNA WEB</A></H3>
+<P ALIGN=center>Para incrustar un frame dentro de una p&aacute;gina, vinculamos la p&aacute;gina del <code><font color="teal">FRAMESET</font></code><br> con la etiqueta <code><font color="teal">&lt;IFRAME&gt;</font></code><br>
+  <br><IFRAME WIDTH=65% HEIGHT=200 SRC="Frames/Peque1/FramePequeno.html">Texto si no cargara el frame</IFRAME>
+</P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII6">ATRIBUTOS DE LOS FRAMES</A></H3>
+<TABLE WIDTH=80%  ALIGN=center BORDER=2>
+<TR><TD><code><font color="teal">MARGINWIDTH=x</font></code></TD><TD>Ancho del margen entre el contenido y el borde del frame. Puede definirse para el <code><font color="teal">FRAMESET</font></code> o para <code><font color="teal">FRAMES</font></code> concretos.</TD></TR>
+<TR><TD><code><font color="teal">MARGIHEIGHT=y</font></code></TD><TD>Alto del margen entre el contenido y el borde del frame. Puede definirse para el <code><font color="teal">FRAMESET</font></code> o para <code><font color="teal">FRAMES</font></code> concretos.</TD></TR>
+<TR><TD><code><font color="teal">SCROLLING=NO/YES</font></code></TD>
+<TD>Hace que desapareczcan las barras de Scroll. Puede definirse para el <code><font color="teal">FRAMESET</font></code> o para <code><font color="teal">FRAMES</font></code> concretos.</TD></TR>
+<TR><TD><code><font color="teal">BORDERCOLOR=#color</font></code></TD>
+<TD>Define el color del borde del frame. Puede definirse para el <code><font color="teal">FRAMESET</font></code> o para <code><font color="teal">FRAMES</font></code> concretos.</TD></TR>
+<TR><TD><code><font color="teal">BORDER=n</font></code></TD>
+<TD>Ancho del borde. Se define para el <code><font color="teal">FRAMESET</font></code>.</TD></TR>
+<TR><TD><code><font color="teal">NORESIZE</font></code></TD><TD>Incluido en la etiqueta que define un <code><font color="teal">FRAME</font></code>, impide que el <code><font color="teal">FRAME</font></code> pueda ser cambiado de tamaño por el usuario.</TD></TR>
+</TABLE>
+<P ALIGN=center>Ejemplo:<br>
+  <br>
+
+<IFRAME WIDTH=65% HEIGHT=500 SRC="Frames/Atributos/FrameAtributos.html">Texto si no cargara el frame</IFRAME></P>
+<HR SIZE=8 WIDTH=35% ALIGN=center>
+<H3 ALIGN=center><A NAME="VIII7">FRAMES DINÁMICOS</A></H3>
+<P ALIGN=center>Para crear frames cuyo contenido cambia:<br>
+  <br>
+
+<IFRAME WIDTH=65% HEIGHT=400 SRC="Frames/Dinamico/FrameDinamico.html">Aqui iría un FRAME guay!</IFRAME>
+
+
+
+</BODY>
+</HTML>
